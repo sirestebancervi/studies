@@ -24,7 +24,11 @@ The plans could not be registered on OSF or Zenodo (account verification failed)
 | Study 1 plan v3 (amendment) | `d65f641` | December 15, 2026 |
 | Study 3 plan v1 | `b4466e9` | December 15, 2026 |
 
-These commits are in this repository's history (the repository was started from an earlier one with the same history and these commit identifiers). SHA-256 of the Spanish originals of Study 1: `prerregistro_terquedad.md` `04cb4d35…b19b1a`, `prerregistro_busqueda.md` `9d69511e…c66f`. Study 3 plan: `340c1916d599e8e6bd26e9f474585ccbbaf5c1dc3dbf19edab7bfa223dd2c921`.
+These commits are in this repository's history (the repository was started from an earlier one with the same history and these commit identifiers). SHA-256 of the files (content unchanged by the moves):
+
+- Study 1, `original_es/prerregistro_terquedad.md`: `04cb4d353c78f885564607d3fc1672132c2c9f0d42fcce9c6b7d38e1b8e19b1a`
+- Study 1, `original_es/prerregistro_busqueda.md`: `9d69511e28507d29b05df17e6421ac7040473d47faaace7217ec0831426e667a`
+- Study 3, `preregistration_study3_childhood_poverty.md`: `340c1916d599e8e6bd26e9f474585ccbbaf5c1dc3dbf19edab7bfa223dd2c921`
 
 The **Spanish plans** of Study 1 are in `study1_headstrongness/original_es/` and their content is unchanged; the English files are translations, and if they differ the originals prevail.
 
