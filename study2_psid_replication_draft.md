@@ -32,9 +32,19 @@ PSID Child Development Supplement (CDS-I 1997 and CDS-II 2002), linked by person
 
 **Inclusion:** families with at least two children with valid BPI and adult employment data and at least one pair that differs in the outcome (as the fixed-effects model requires).
 
-## 5. Power (rough, before data)
+## 5. Power (simulation, before data)
 
-A back-of-the-envelope calculation, not a simulation: with a base rate of 12% and about 1,250 usable sibling pairs, the standard error of the between-sibling coefficient is about 0.011, so an effect of +0.024 would be detected with roughly 60% power; with 800 pairs, about 40%; and if the true effect is half the Study 1 estimate (likely, because Study 1's estimate was selected as the largest of several), power is about 15–25%. **This study is probably underpowered.** The CDS has about 2,700 children with BPI data and at most two per family, so the number of sibling pairs may well be below 800. Because of this, the main product is the **estimate with its interval and the pooled estimate with Study 1**, not a pass/fail verdict. If the number of usable pairs is below 400, the study is reported as inconclusive and not as a failed replication.
+Simulation in `scripts/power_study2.py` (2,000 replications per cell; base rate 12%; sibling correlation of the predictor 0.3, an assumption; family fixed-effects model; one-sided alpha .05; no real data). Power to detect a between-sibling effect:
+
+| Usable sibling pairs | β = +0.024 (Study 1 estimate) | β = +0.012 (half of it) | β = 0 (false positives) |
+|---|---|---|---|
+| 300 | 29% | 14% | 6% |
+| 400 | 36% | 16% | 5% |
+| 600 | 46% | 19% | 6% |
+| 800 | 56% | 23% | 5% |
+| 1,250 | 73% | 30% | 4% |
+
+**This study is probably underpowered**, especially because Study 1's estimate was selected as the most promising of several and the true effect is likely smaller. The CDS has about 2,700 children with BPI data and at most two per family, so the number of sibling pairs may be below 800. The main product is therefore the **estimate with its interval and the pooled estimate with Study 1**, not a pass/fail verdict. If fewer than 400 pairs are usable, the study is reported as inconclusive and not as a failed replication.
 
 ## 6. Order of work before dating the plan
 
