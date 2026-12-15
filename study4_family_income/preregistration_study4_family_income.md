@@ -1,6 +1,6 @@
-# Study 4 preregistration (DRAFT, not yet time-stamped): Family income position in childhood and incorporated self-employment in adulthood
+# Study 4 preregistration: Family income position in childhood and incorporated self-employment in adulthood
 
-Draft of December 15, 2026. The real outcome has **not** been crossed with any income variable. Only coding and coverage were checked (Section 6), with a random fake outcome.
+Version 1, December 15, 2026. Time-stamped by Git commit and SHA-256 hash, as in the previous studies. The real outcome has **not** been crossed with any income variable. Only coding and coverage were checked (Section 6), with a random fake outcome.
 
 ## 0. How this study depends on Study 3 (read first)
 
