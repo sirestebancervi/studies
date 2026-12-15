@@ -1,6 +1,6 @@
-# Study 3 (DRAFT, not yet time-stamped): Family poverty in childhood and self-employment in adulthood
+# Study 3 preregistration: Family poverty in childhood and self-employment in adulthood
 
-Draft of December 15, 2026. **The real outcome has not been crossed with any poverty variable.** Only coding and coverage were checked (Section 7), with a randomly generated fake outcome. This draft is finalized, dated (GitHub commit and hashes) and only then analyzed once.
+Version 1, December 15, 2026. Time-stamped by Git commit and SHA-256 hash, as in Studies 1 and 2 (OSF and Zenodo were not available). **The real outcome has not been crossed with any poverty variable.** Only coding and coverage were checked (Section 7), with a randomly generated fake outcome. The analysis will be run once, after this plan is dated.
 
 ## 1. Question
 
@@ -44,6 +44,8 @@ Logistic regression with errors clustered by mother, Holm correction for the two
 **Exploratory, declared as such (not part of the confirmatory result):** early (0–5) versus later (6–14) exposure windows. These two windows are the only alternative definitions that will be examined, and both will be reported whatever the result.
 
 ## 6. Power (rough, closed-form; not a simulation)
+
+**Interpretation rule fixed in advance.** H1 (incorporated, about 250 cases) has limited power. If H1 is not significant it will be reported as *not detected*, never as *no effect*, and its confidence interval will be given so readers can see which effect sizes are excluded. H2 (unincorporated, about 650 cases) has good power, so a null there is informative for medium and large effects. Incorporated and unincorporated self-employment will not be merged into one outcome to gain cases, because the merged group mixes entrepreneurs with independent tradespeople.
 
 With the Study 1 outcome counts (about 250 incorporated and about 650 unincorporated cases among 6,697 people), the standard error of a log odds ratio per SD of a standardized predictor is roughly 0.067 for incorporated and 0.043 for unincorporated. An OR of 1.15 per SD would be detected with about 45–55% power for incorporated (at the Holm threshold) and about 90% for unincorporated. These are optimistic: the clustering and the covariates reduce power. The incorporated outcome is the weak point.
 

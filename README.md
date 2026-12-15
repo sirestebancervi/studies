@@ -18,6 +18,8 @@ Preregistered study of whether maternally rated childhood headstrongness (ages 4
 | Original Spanish plans (the time-stamped record), Spanish manuscript and walkthrough | [`original_es/`](original_es/) |
 | Analysis and search code | [`scripts/`](scripts/) |
 | Real results (all predictors tested) | [`results/`](results/) |
+| Study 2 draft plan (PSID sibling replication; not yet dated) | [`study2_psid_replication_draft.md`](study2_psid_replication_draft.md) |
+| Study 3 plan (childhood poverty and self-employment) | [`preregistration_study3_childhood_poverty.md`](preregistration_study3_childhood_poverty.md) |
 
 ## About the time-stamped record
 
