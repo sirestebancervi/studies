@@ -1,0 +1,16 @@
+*** REAL RESULT ***
+children with >=5 observed income years and adult data: 6209; mean percentile 38.0
+H1 income position -> incorporated (confirmatory) n= 6209 cases= 242 OR=1.27 95%CI=1.06-1.52 p=0.008
+H1 two-sided alpha .05: CONFIRMED
+Secondary: income position -> unincorporated   n= 6209 cases= 618 OR=0.95 95%CI=0.83-1.09 p=0.472
+--- sensitivity ---
+incorporated: without mother's education and AFQT n= 6209 cases= 242 OR=1.36 95%CI=1.15-1.60 p=0.000
+incorporated: >= 8 observed years              n= 4897 cases= 202 OR=1.33 95%CI=1.08-1.64 p=0.007
+incorporated: mother never self-employed 0-14  n= 4404 cases= 160 OR=1.31 95%CI=1.04-1.65 p=0.023
+incorporated: IPW for adult follow-up          n= 6209 cases= 242 OR=1.27 95%CI=1.07-1.52 p=0.008
+incorporated: between siblings (linear)        n= 5152 diff=-0.0165 95%CI=-0.0509 to +0.0178
+unincorporated: without mother's education and AFQT n= 6209 cases= 618 OR=0.97 95%CI=0.86-1.10 p=0.655
+unincorporated: >= 8 observed years            n= 4897 cases= 513 OR=0.90 95%CI=0.77-1.04 p=0.155
+unincorporated: mother never self-employed 0-14 n= 4404 cases= 416 OR=0.88 95%CI=0.75-1.02 p=0.093
+unincorporated: IPW for adult follow-up        n= 6209 cases= 618 OR=0.95 95%CI=0.84-1.09 p=0.495
+unincorporated: between siblings (linear)      n= 5152 diff=+0.0123 95%CI=-0.0422 to +0.0669
