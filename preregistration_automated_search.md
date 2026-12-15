@@ -1,4 +1,4 @@
-> **English translation** of `prerregistro_busqueda.md` (Spanish original, commit `5421dd0`). The Spanish file is the time-stamped record; if the two differ, the Spanish original prevails. Statements such as "not yet registered" describe the situation on the original date.
+> **English translation** of `original_es/prerregistro_busqueda.md` (Spanish original, commit `5421dd0`). The Spanish file is the time-stamped record; if the two differ, the Spanish original prevails. Statements such as "not yet registered" describe the situation on the original date.
 
 # Automated search for childhood predictors of self-employment
 

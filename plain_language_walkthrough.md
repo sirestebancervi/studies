@@ -1,4 +1,4 @@
-> **English translation** of `explicacion_paso_a_paso.md`.
+> **English translation** of `original_es/explicacion_paso_a_paso.md`.
 
 # What we did, step by step (in plain language)
 

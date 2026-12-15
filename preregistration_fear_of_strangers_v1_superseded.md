@@ -1,4 +1,4 @@
-> **English translation** of `prerregistro_miedo_extranos.md` (Spanish original, commit `5421dd0`). This plan was **superseded** by the headstrongness plan before any predictor was crossed with the real outcome; it is kept for transparency. The Spanish file is the time-stamped record.
+> **English translation** of `original_es/prerregistro_miedo_extranos.md` (Spanish original, commit `5421dd0`). This plan was **superseded** by the headstrongness plan before any predictor was crossed with the real outcome; it is kept for transparency. The Spanish file is the time-stamped record.
 
 # Fear of strangers in early infancy and self-employment in adulthood
 
