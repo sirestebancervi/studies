@@ -17,12 +17,30 @@ Preregistered study of whether maternally rated childhood headstrongness (ages 4
 | Plain-language walkthrough (English translation) | [`plain_language_walkthrough.md`](plain_language_walkthrough.md) |
 | Original Spanish plans (the time-stamped record), Spanish manuscript and walkthrough | [`original_es/`](original_es/) |
 | Analysis and search code | [`scripts/`](scripts/) |
+| Real results (all predictors tested) | [`results/`](results/) |
 
 ## About the time-stamped record
 
 The **Spanish plans** in `original_es/` are the originals and their content is unchanged, so their SHA-256 hashes and commit history stay valid (they were moved there on December 15, 2026 without editing them). The English files in the root are translations for readers; if they differ from the Spanish originals, the originals prevail.
 
 The plan could not be registered on OSF or Zenodo (account verification failed), so it was time-stamped with Git commits (`5421dd0`: plans v1/v2 and code; `d65f641`: plan v3), before the real outcome was analyzed. The analysis was run once, on December 15, 2026. Deviations and failures are listed in Section 5 of the manuscript.
+
+## File renaming
+
+On December 15, 2026, after the analysis, file and folder names were translated to English **mechanically, without changing the logic**. Re-running the code on the fake outcome gives identical output to before the rename (checked for the headstrongness analysis and for both search steps). The dated plans refer to the old names:
+
+| Old name | New name |
+|---|---|
+| `scripts/analisis.py` | `scripts/analysis.py` |
+| `scripts/busqueda.py` | `scripts/search.py` |
+| `scripts/potencia.py` | `scripts/power.py` |
+| `scripts/extraer_madre.py` | `scripts/extract_mother.py` |
+| `scripts/calidad_medida.py` | `scripts/measure_quality.py` |
+| `scripts/calidad_terquedad.py` | `scripts/headstrong_quality.py` |
+| `scripts/contar_muestra.py` | `scripts/count_sample.py` |
+| `resultados/` | `results/` |
+| `resultados/todos_real.csv` | `results/all_real.csv` |
+| `datos/` | `data/` (not in the repo) |
 
 ## Data
 

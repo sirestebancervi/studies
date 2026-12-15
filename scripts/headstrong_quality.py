@@ -1,6 +1,6 @@
 """Muestra y estabilidad de la subescala 'headstrong' (BPI). NO cruza con ningún resultado laboral."""
 import csv, re, statistics as st, collections
-from analisis import base, fila, trabajo
+from analysis import base, fila, trabajo
 
 V = [(r.replace(".", ""), a, d) for r, a, d in
      (m.groups() for m in map(fila.match, open(f"{base}.sdf", encoding="latin-1")) if m)]

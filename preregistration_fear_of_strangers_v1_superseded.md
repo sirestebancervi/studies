@@ -65,7 +65,7 @@ Birth year (10th, 50th and 90th percentiles): 1984, 1988, 1993.
 
 ## 7. Power (simulation)
 
-500 simulations per cell, with the real predictor and families, simulated outcome (about 10% cases), family clustering and a model without covariates (`scripts/potencia.py`). "Reliability" is the proportion of the response that reflects the trait; its real value is unknown.
+500 simulations per cell, with the real predictor and families, simulated outcome (about 10% cases), family clustering and a model without covariates (`scripts/power.py`). "Reliability" is the proportion of the response that reflects the trait; its real value is unknown.
 
 | Reliability | True OR of the trait | Detects the effect | Declares equivalence |
 |---|---|---|---|

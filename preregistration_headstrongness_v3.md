@@ -41,7 +41,7 @@ With two confirmatory hypotheses, the Holm correction is used (global alpha 0.05
 
 ## 6. Analysis
 
-As in `scripts/analisis.py`: logistic regression with errors clustered by mother. Covariates: sex, racial or ethnic group, birth year, birth order, gestational weeks, birth weight, mother's education and AFQT score (2006 revision), mother's self-employment between the child's birth and age 14, and number of adult rounds. The mother's data come from the main NLSY79 file 1979–2022 (`scripts/extraer_madre.py`). Self-employment is coded 3 up to 1993 and 4 from 1994. In the sample, 1,646 of 6,697 had a mother with some self-employment period; data are missing for that variable in 304 and for AFQT in 260.
+As in `scripts/analysis.py`: logistic regression with errors clustered by mother. Covariates: sex, racial or ethnic group, birth year, birth order, gestational weeks, birth weight, mother's education and AFQT score (2006 revision), mother's self-employment between the child's birth and age 14, and number of adult rounds. The mother's data come from the main NLSY79 file 1979–2022 (`scripts/extract_mother.py`). Self-employment is coded 3 up to 1993 and 4 from 1994. In the sample, 1,646 of 6,697 had a mother with some self-employment period; data are missing for that variable in 304 and for AFQT in 260.
 
 Sensitivity: by sex; self-employment in 2+ rounds; weighting by probability of follow-up; between-sibling comparison (linear).
 
@@ -49,7 +49,7 @@ Equivalence: 90% interval entirely between OR 0.83 and 1.20 = no relevant associ
 
 ## 7. Power
 
-200 simulations per cell, assumed reliability 0.6, no covariates (`scripts/potencia.py`).
+200 simulations per cell, assumed reliability 0.6, no covariates (`scripts/power.py`).
 
 | True OR of the trait | Detects the effect |
 |---|---|

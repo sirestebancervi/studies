@@ -1,6 +1,6 @@
 """Potencia por simulación: usa el predictor y las familias reales, con resultado simulado."""
 import math, random
-from analisis import cargar, estandarizar
+from analysis import cargar, estandarizar
 from logit import logistica
 
 todos = cargar(False)

@@ -1,13 +1,13 @@
 """Búsqueda exploratoria de predictores en la niñez, con mitad de descubrimiento y mitad de confirmación.
-Por defecto usa un resultado INVENTADO. Reglas: ver prerregistro_busqueda.md."""
+Por defecto usa un resultado INVENTADO. Reglas: ver preregistration_automated_search.md."""
 import argparse, array, csv, hashlib, json, math, pickle, random, re, statistics as st, sys
 from multiprocessing import Pool
 from pathlib import Path
-from analisis import base, cargar, matriz
+from analysis import base, cargar, matriz
 from logit import logistica
 
 RAIZ = base.parent.parent
-CACHE = base.parent / "busqueda_matriz.pkl"
+CACHE = base.parent / "search_matrix.pkl"
 SEMILLA = "tesis-emprendimiento-2026"
 FAMILIAS = r"^(TEMPERAMENT|HOW MY CHILD|MOTOR & SOCIAL|BEHAVIOR PROBLEMS|HOME|INT OBSERVATION OF HOME|WHAT I AM LIKE|CHILD SELF|SCHOOL|CHILD HEALTH|HEALTH|CHILD BACKGROUND)"
 PRUEBAS = r"^(PPVT|PIAT|DIGIT SPAN|VERBAL MEMORY|MEMORY FOR|BODY PARTS)"  # solo puntajes
@@ -125,9 +125,9 @@ def main():
         return construir()
     if a.real and a.sembrar:
         sys.exit("--sembrar solo vale en ensayo")
-    modo = "real" if a.real else ("sembrado" if a.sembrar else "ensayo")
-    salida = RAIZ / "resultados"; salida.mkdir(exist_ok=True)
-    cand, conf = salida / f"candidatos_{modo}.json", salida / f"confirmacion_{modo}.json"
+    modo = "real" if a.real else ("planted" if a.sembrar else "trial")
+    salida = RAIZ / "results"; salida.mkdir(exist_ok=True)
+    cand, conf = salida / f"candidates_{modo}.json", salida / f"confirmation_{modo}.json"
     if a.real and (cand if a.paso == "explorar" else conf).exists():
         sys.exit("Este paso ya se ejecutó con el resultado real; se corre una sola vez.")
     ids, datos, personas, idx = preparar(a.real, 0 if a.paso == "explorar" else 1, a.sembrar)
@@ -142,7 +142,7 @@ def main():
         q = 1.0
         for i in range(k, 0, -1):  # Benjamini-Hochberg
             q = min(q, res[i - 1]["p"] * k / i); res[i - 1]["q"] = q
-        with open(salida / f"todos_{modo}.csv", "w", newline="") as f:
+        with open(salida / f"all_{modo}.csv", "w", newline="") as f:
             w = csv.DictWriter(f, fieldnames=["nombre", "n", "OR", "b", "p", "q"]); w.writeheader(); w.writerows(res)
         top = []
         for r in res:

@@ -12,7 +12,7 @@ Preregistration draft (December 14, 2026). Not yet registered. **Exploratory** s
 
 Headstrongness is also part of the search; its result there does not count as independent evidence.
 
-## Rules (implemented in `scripts/busqueda.py`)
+## Rules (implemented in `scripts/search.py`)
 
 **What is included.** Questions from the NLSY79 child file, rounds from 1986, answered between ages 0 and 14, from these families: temperament, motor and social development, behavior problems, home, home observation, child self-report, school, health, child background and self-concept. From the cognitive tests, scores only.
 
@@ -28,7 +28,7 @@ Headstrongness is also part of the search; its result there does not count as in
 
 **Confirmation.** The 10 are tested in the other half, with Holm correction (alpha 0.05, two-sided). A predictor replicates if it passes the correction and keeps its sign.
 
-**Reporting.** All predictors tested are published (`resultados/todos_real.csv`), whether they replicate or not.
+**Reporting.** All predictors tested are published (`results/all_real.csv`), whether they replicate or not.
 
 ## Method trials (fake outcome)
 

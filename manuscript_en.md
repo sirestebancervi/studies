@@ -83,7 +83,7 @@ The intervals in the rows above fit within the equivalence criterion (OR 0.83–
 
 ### 3.2 Exploratory search
 
-Of 614 predictors tested in the first half, 38 had p < .05 (about 31 are expected by chance) and 1 had q < .10. In the second half, **1 of 10** predictors replicated (Table 2). The full list is in `resultados/todos_real.csv`.
+Of 614 predictors tested in the first half, 38 had p < .05 (about 31 are expected by chance) and 1 had q < .10. In the second half, **1 of 10** predictors replicated (Table 2). The full list is in `results/all_real.csv`.
 
 **Table 2.** Top 10 predictors from the first half and their test in the second half.
 

@@ -2,7 +2,7 @@
 import csv, re, sys, collections
 from pathlib import Path
 
-datos = Path(__file__).resolve().parent.parent / "datos"
+datos = Path(__file__).resolve().parent.parent / "data"
 base = datos / "nlscya_all_1979-2020"
 
 fila = re.compile(r"^([A-Z]\d{5}\.\d{2})\s+(\d{4}|XRND)\s+(.*?)\s+\S+\s*$")

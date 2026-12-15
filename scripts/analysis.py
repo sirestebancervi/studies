@@ -4,7 +4,7 @@ import argparse, collections, csv, math, random, re, statistics as st
 from pathlib import Path
 from logit import logistica, efectos_fijos
 
-base = Path(__file__).resolve().parent.parent / "datos" / "nlscya_all_1979-2020"
+base = Path(__file__).resolve().parent.parent / "data" / "nlscya_all_1979-2020"
 fila = re.compile(r"^([A-Z]\d{5}\.\d{2})\s+(\d{4}|XRND)\s+(.*?)\s+\S+\s*$")
 ITEMS = {"extranos": r"STRANGERS", "animales": r"DOGS/CATS", "medico": r"DOCTOR", "separacion": r"MOM LEAVES"}
 
@@ -24,7 +24,7 @@ def cargar(real, completo=False):
         inc = [(ix[r], int(a), trabajo(d)) for r, a, d in V if r[0] == "Y" and d.startswith("BUSINESS INCORPORATED")]
         educ = [ix[r] for r, a, d in V if d.startswith("HIGHEST GRADE COMPLETED BY MOTHER")]
         terq = [ix[r] for r, a, d in V if d.endswith("HEADSTRONG STANDARD SCORE - ALL CHILDREN")]
-        with open(base.parent / "madre.csv", newline="") as g:
+        with open(base.parent / "mother.csv", newline="") as g:
             madres = {m["id"]: m for m in csv.DictReader(g)}
         filas = []
         for x in lector:

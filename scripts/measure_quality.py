@@ -2,7 +2,7 @@
 import csv, re, statistics as st, collections
 from pathlib import Path
 
-base = Path(__file__).resolve().parent.parent / "datos" / "nlscya_all_1979-2020"
+base = Path(__file__).resolve().parent.parent / "data" / "nlscya_all_1979-2020"
 fila = re.compile(r"^([A-Z]\d{5}\.\d{2})\s+(\d{4}|XRND)\s+(.*?)\s+\S+\s*$")
 variables = [m.groups() for m in map(fila.match, open(f"{base}.sdf", encoding="latin-1")) if m]
 temp = [(r.replace(".", ""), a, d) for r, a, d in variables if re.search(r"^TEMPERAMENT \((0-11|12-23) MONTHS\)", d)]
