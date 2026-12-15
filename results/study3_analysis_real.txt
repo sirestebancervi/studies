@@ -1,0 +1,19 @@
+*** REAL RESULT ***
+children with >=5 observed poverty years and adult data: 6209; mean share in poverty 0.30
+H1 poverty -> incorporated self-employment     n= 6209 cases= 242 OR=0.91 95%CI=0.80-1.03 p=0.145
+H2 poverty -> unincorporated self-employment   n= 6209 cases= 618 OR=1.08 95%CI=0.99-1.17 p=0.070
+Holm (alpha .05): H1 not confirmed; H2 not confirmed
+--- sensitivity ---
+incorporated: >= 8 observed years              n= 4897 cases= 202 OR=0.90 95%CI=0.78-1.04 p=0.149
+incorporated: mother never self-employed 0-14  n= 4404 cases= 160 OR=0.92 95%CI=0.80-1.08 p=0.309
+incorporated: IPW for adult follow-up          n= 6209 cases= 242 OR=0.92 95%CI=0.81-1.04 p=0.179
+incorporated: between siblings (linear)        n= 5152 diff=+0.0071 95%CI=-0.0091 to +0.0234
+unincorporated: >= 8 observed years            n= 4897 cases= 513 OR=1.11 95%CI=1.02-1.22 p=0.022
+unincorporated: mother never self-employed 0-14 n= 4404 cases= 416 OR=1.11 95%CI=1.01-1.21 p=0.027
+unincorporated: IPW for adult follow-up        n= 6209 cases= 618 OR=1.07 95%CI=0.99-1.16 p=0.102
+unincorporated: between siblings (linear)      n= 5152 diff=+0.0250 95%CI=-0.0036 to +0.0536
+--- exploratory windows (>= 2 observed years in the window) ---
+incorporated: exposure at ages 0-5             n= 6083 cases= 237 OR=0.96 95%CI=0.86-1.07 p=0.411
+unincorporated: exposure at ages 0-5           n= 6083 cases= 602 OR=1.04 95%CI=0.97-1.12 p=0.287
+incorporated: exposure at ages 6-14            n= 6101 cases= 239 OR=0.92 95%CI=0.81-1.04 p=0.164
+unincorporated: exposure at ages 6-14          n= 6101 cases= 611 OR=1.07 95%CI=1.00-1.15 p=0.062
