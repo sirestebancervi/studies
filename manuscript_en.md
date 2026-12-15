@@ -1,6 +1,6 @@
 # Childhood Headstrongness and Self-Employment in Adulthood: A Preregistered Study Using the NLSY79 Child and Young Adult Data
 
-**Author:** [author name, affiliation and email]
+**Author:** Esteban Leonardo Cervi, independent researcher (https://www.estebancervi.com)
 **Version date:** December 15, 2026
 **Time-stamped plan and code:** https://github.com/sirestebancervi/childhood-temperament-entrepreneurship-prereg (plan v2 commit: `5421dd0`; amendment v3: `d65f641`)
 
@@ -131,13 +131,13 @@ The automated search with real data produced no usable findings. Its behavior wa
 
 ## 6. Declarations
 
-**Use of artificial intelligence.** The design of the analysis, the code, its execution and the drafting of this manuscript were carried out with an artificial intelligence assistant (Claude, by Anthropic). The author signs as responsible for all content. Data, code and change history are public so that any reader can reproduce them.
+**Use of artificial intelligence.** The design of the analysis, the code, its execution and the drafting of this manuscript were carried out with an artificial intelligence assistant (Claude, by Anthropic). The author directed the AI assistant and the development of the research: he set the goal, chose among the alternatives the assistant proposed at each stage (including the study topic and the exploratory search), and approved the plan before any real outcome data were analyzed. The author signs as responsible for all content. Data, code and change history are public so that any reader can reproduce them.
 
 **Data and code.** The data are public (NLS, Bureau of Labor Statistics) and are not redistributed. Code, plans and results are in the repository indicated above.
 
-**Conflicts of interest.** [To be completed by the author.]
+**Conflicts of interest.** The author declares no conflicts of interest.
 
-**Funding.** [To be completed by the author.]
+**Funding.** The author received no specific funding for this work.
 
 ## References
 

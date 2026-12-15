@@ -1,6 +1,6 @@
 # Terquedad en la niñez y trabajo por cuenta propia en la adultez: un estudio preregistrado con el NLSY79 Child and Young Adult
 
-**Autor:** [nombre del autor, afiliación y correo]
+**Autor:** Esteban Leonardo Cervi, investigador independiente (https://www.estebancervi.com)
 **Fecha de esta versión:** 15 de diciembre de 2026
 **Plan fechado y código:** https://github.com/sirestebancervi/childhood-temperament-entrepreneurship-prereg (commit del plan v2: `5421dd0`; enmienda v3: `d65f641`)
 
@@ -131,13 +131,13 @@ La búsqueda automática con datos reales no produjo hallazgos utilizables. Su c
 
 ## 6. Declaraciones
 
-**Uso de inteligencia artificial.** El diseño del análisis, el código, la ejecución y la redacción de este manuscrito se realizaron con un asistente de inteligencia artificial (Claude, de Anthropic). El autor firma como responsable de todo el contenido. Los datos, el código y el historial de cambios son públicos para que cualquier lector pueda reproducirlos.
+**Uso de inteligencia artificial.** El diseño del análisis, el código, la ejecución y la redacción de este manuscrito se realizaron con un asistente de inteligencia artificial (Claude, de Anthropic). El autor dirigió al asistente de inteligencia artificial y el desarrollo de la investigación: fijó el objetivo, eligió entre las alternativas que el asistente propuso en cada etapa (incluidos el tema del estudio y la búsqueda exploratoria) y aprobó el plan antes de que se analizara ningún dato del resultado real. El autor firma como responsable de todo el contenido. Los datos, el código y el historial de cambios son públicos para que cualquier lector pueda reproducirlos.
 
 **Datos y código.** Los datos son públicos (NLS, Bureau of Labor Statistics) y no se redistribuyen. El código, los planes y los resultados están en el repositorio indicado arriba.
 
-**Conflictos de interés.** [A completar por el autor.]
+**Conflictos de interés.** El autor declara no tener conflictos de interés.
 
-**Financiación.** [A completar por el autor.]
+**Financiación.** El autor no recibió financiación específica para este trabajo.
 
 ## Referencias
 
