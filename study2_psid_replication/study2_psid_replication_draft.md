@@ -4,7 +4,7 @@ Draft of December 15, 2026. **No PSID data have been downloaded or viewed.** Thi
 
 ## 1. Background and why this study
 
-Study 1 (`manuscript_en.md`) found no confirmed association between maternally rated childhood headstrongness and self-employment (OR per SD = 1.07; 95% CI 0.99–1.16; p = .077). Its only lead was a **between-sibling** estimate of +2.4 percentage points per SD (95% CI +0.7 to +4.1), a sensitivity analysis outside the Holm correction, found after the main result was known. This study tests that lead **once, in an independent sample**, with the hypothesis fixed in advance. Study 1 estimates are the prior; they were not selected from this sample.
+Study 1 (`study1_headstrongness/manuscript_en.md`) found no confirmed association between maternally rated childhood headstrongness and self-employment (OR per SD = 1.07; 95% CI 0.99–1.16; p = .077). Its only lead was a **between-sibling** estimate of +2.4 percentage points per SD (95% CI +0.7 to +4.1), a sensitivity analysis outside the Holm correction, found after the main result was known. This study tests that lead **once, in an independent sample**, with the hypothesis fixed in advance. Study 1 estimates are the prior; they were not selected from this sample.
 
 A between-sibling design reduces confounding by everything siblings share (family resources, neighborhood, parenting style on average, part of genetic background). It does **not** establish causation: birth order, differential parental treatment and other within-family differences remain.
 

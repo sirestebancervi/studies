@@ -1,4 +1,4 @@
-> **English translation** of `original_es/explicacion_paso_a_paso.md`.
+> **English translation** of `study1_headstrongness/original_es/explicacion_paso_a_paso.md`.
 
 # What we did, step by step (in plain language)
 
@@ -36,7 +36,7 @@ It was run once, on December 15, 2026.
 **Result of the search over 614 characteristics.** Only one "repeated", but it was an error of my program: an administrative question where almost everyone answered "yes" and only ten children answered "no", and those ten produced the effect. It does not count. In other words, **no predictor was found**.
 
 ## Step 8. The final manuscript
-The full manuscript was written (`manuscript_en.md`, with a Spanish version in `manuscrito.md`) with the result exactly as it came out, including the errors, the list of things that could not be done (for example, reading one article in full) and the statement that the AI did the work under the author's direction.
+The full manuscript was written (`study1_headstrongness/manuscript_en.md`, with a Spanish version in `manuscrito.md`) with the result exactly as it came out, including the errors, the list of things that could not be done (for example, reading one article in full) and the statement that the AI did the work under the author's direction.
 
 ## What it means
 - A child's headstrongness does not strongly predict that they will become entrepreneurial as an adult.

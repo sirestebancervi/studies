@@ -1,4 +1,4 @@
-> **English translation** of `original_es/prerregistro_terquedad.md` (Spanish original, commit `d65f641`, version 3). The Spanish file is the time-stamped record; if the two differ, the Spanish original prevails. Statements such as "not yet registered" describe the situation on the original date.
+> **English translation** of `study1_headstrongness/original_es/prerregistro_terquedad.md` (Spanish original, commit `d65f641`, version 3). The Spanish file is the time-stamped record; if the two differ, the Spanish original prevails. Statements such as "not yet registered" describe the situation on the original date.
 
 # Childhood headstrongness and self-employment in adulthood
 

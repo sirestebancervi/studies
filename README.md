@@ -1,35 +1,36 @@
-# Childhood headstrongness and self-employment (NLSY79): a preregistered study
+# Childhood origins of self-employment: preregistered studies with public longitudinal data
 
-Preregistered study of whether maternally rated childhood headstrongness (ages 4–14) predicts self-employment at age 25+ in the NLSY79 Child and Young Adult data, plus a preregistered exploratory search over 614 childhood predictors with discovery/confirmation split by family.
+A small program of preregistered studies on whether things measured in childhood predict self-employment in adulthood, using public NLSY79 Child and Young Adult data (and, for Study 2, the PSID Child Development Supplement).
 
-**Main result:** headstrongness was not confirmed as a predictor (OR per SD = 1.07, 95% CI 0.99–1.16, p = .077); the exploratory search produced no usable finding. See the manuscript.
+**Author:** Esteban Leonardo Cervi, independent researcher (https://www.estebancervi.com). Analysis design, code, execution and drafting were carried out with an AI assistant (Claude, Anthropic) under the author's direction; see the AI-use statement in each manuscript.
 
-**Author:** Esteban Leonardo Cervi, independent researcher (https://www.estebancervi.com). Analysis design, code, execution and drafting were carried out with an AI assistant (Claude, Anthropic) under the author's direction; see the AI-use statement in the manuscript.
+## Studies
 
-## Where things are
+| Study | Question | Status | Folder |
+|---|---|---|---|
+| 1 | Does maternally rated childhood headstrongness predict self-employment at 25+? (plus a preregistered exploratory search over 614 childhood predictors) | **Done.** Not confirmed (OR per SD = 1.07, 95% CI 0.99–1.16, p = .077); the search produced no usable finding. Manuscript written. | [`study1_headstrongness/`](study1_headstrongness/) |
+| 2 | Is the between-sibling lead from Study 1 replicated in the PSID Child Development Supplement? | **Draft.** Waiting for PSID data access. Probably underpowered (see its Section 5). Not yet time-stamped. | [`study2_psid_replication/`](study2_psid_replication/) |
+| 3 | Does family poverty at ages 0–14 predict incorporated and unincorporated self-employment? | **Plan time-stamped** (December 15, 2026). Analysis script and real run pending. | [`study3_childhood_poverty/`](study3_childhood_poverty/) |
 
-| What | File |
-|---|---|
-| Manuscript (English) | [`manuscript_en.md`](manuscript_en.md) |
-| Preregistered plan, headstrongness (v3, English translation) | [`preregistration_headstrongness_v3.md`](preregistration_headstrongness_v3.md) |
-| Preregistered plan, automated search (English translation) | [`preregistration_automated_search.md`](preregistration_automated_search.md) |
-| Superseded plan, fear of strangers (English translation) | [`preregistration_fear_of_strangers_v1_superseded.md`](preregistration_fear_of_strangers_v1_superseded.md) |
-| Plain-language walkthrough (English translation) | [`plain_language_walkthrough.md`](plain_language_walkthrough.md) |
-| Original Spanish plans (the time-stamped record), Spanish manuscript and walkthrough | [`original_es/`](original_es/) |
-| Analysis and search code | [`scripts/`](scripts/) |
-| Real results (all predictors tested) | [`results/`](results/) |
-| Study 2 draft plan (PSID sibling replication; not yet dated) | [`study2_psid_replication_draft.md`](study2_psid_replication_draft.md) |
-| Study 3 plan (childhood poverty and self-employment) | [`preregistration_study3_childhood_poverty.md`](preregistration_study3_childhood_poverty.md) |
+Code shared by all studies is in [`scripts/`](scripts/) and the real results of Study 1 in [`results/`](results/).
 
-## About the time-stamped record
+## Time-stamped record
 
-The **Spanish plans** in `original_es/` are the originals and their content is unchanged, so their SHA-256 hashes and commit history stay valid (they were moved there on December 15, 2026 without editing them). The English files in the root are translations for readers; if they differ from the Spanish originals, the originals prevail.
+The plans could not be registered on OSF or Zenodo (account verification failed), so each plan is time-stamped with a Git commit and SHA-256 hashes sent by email to the author, before the real outcome is analyzed.
 
-The plan could not be registered on OSF or Zenodo (account verification failed), so it was time-stamped with Git commits (`5421dd0`: plans v1/v2 and code; `d65f641`: plan v3), before the real outcome was analyzed. The analysis was run once, on December 15, 2026. Deviations and failures are listed in Section 5 of the manuscript.
+| Plan | Commit | Date |
+|---|---|---|
+| Study 1 plans v1/v2 and code | `5421dd0` | December 13–14, 2026 |
+| Study 1 plan v3 (amendment) | `d65f641` | December 15, 2026 |
+| Study 3 plan v1 | `b4466e9` | December 15, 2026 |
 
-## File renaming
+These commits are in this repository's history (the repository was started from an earlier one with the same history and these commit identifiers). SHA-256 of the Spanish originals of Study 1: `prerregistro_terquedad.md` `04cb4d35…b19b1a`, `prerregistro_busqueda.md` `9d69511e…c66f`. Study 3 plan: `340c1916d599e8e6bd26e9f474585ccbbaf5c1dc3dbf19edab7bfa223dd2c921`.
 
-On December 15, 2026, after the analysis, file and folder names were translated to English **mechanically, without changing the logic**. Re-running the code on the fake outcome gives identical output to before the rename (checked for the headstrongness analysis and for both search steps). The dated plans refer to the old names:
+The **Spanish plans** of Study 1 are in `study1_headstrongness/original_es/` and their content is unchanged; the English files are translations, and if they differ the originals prevail.
+
+## File renaming and moves
+
+On December 15, 2026, after the Study 1 analysis, file and folder names were translated to English **mechanically, without changing the logic**; re-running the code on the fake outcome gives identical output. Later, the documents were moved into one folder per study. The dated plans refer to the old names:
 
 | Old name | New name |
 |---|---|
@@ -43,10 +44,11 @@ On December 15, 2026, after the analysis, file and folder names were translated 
 | `resultados/` | `results/` |
 | `resultados/todos_real.csv` | `results/all_real.csv` |
 | `datos/` | `data/` (not in the repo) |
+| `prerregistro_*.md`, `manuscrito.md` | `study1_headstrongness/original_es/` |
 
 ## Data
 
-Public NLSY79 data (Bureau of Labor Statistics, https://www.nlsinfo.org/). Not redistributed here. Scripts are written with Spanish variable names and comments.
+Public data from the U.S. Bureau of Labor Statistics (https://www.nlsinfo.org/) and, for Study 2, the PSID (https://psidonline.isr.umich.edu/). Not redistributed here. Scripts are written with Spanish variable names and comments.
 
 ## License
 
