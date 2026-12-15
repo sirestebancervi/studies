@@ -1,0 +1,11 @@
+*** RESULTADO REAL ***
+H1 terquedad -> cuenta propia      n=6697 casos= 895 OR=1.07 IC95=0.99-1.16 IC90=1.01-1.15 p=0.077 equivalencia=sí
+H2 terquedad x mujer               n=6697 casos= 895 OR=1.00 IC95=0.86-1.17 IC90=0.88-1.14 p=0.978 equivalencia=sí
+H3 terquedad -> constituida        n=6697 casos= 250 OR=0.98 IC95=0.85-1.13 IC90=0.87-1.11 p=0.773 equivalencia=sí
+Sens. varones                      n=3339 casos= 494 OR=1.07 IC95=0.96-1.19 IC90=0.97-1.17 p=0.251 equivalencia=sí
+Sens. mujeres                      n=3358 casos= 401 OR=1.08 IC95=0.96-1.22 IC90=0.98-1.19 p=0.187 equivalencia=sí
+Sens. 2+ rondas                    n=6697 casos= 259 OR=1.03 IC95=0.90-1.19 IC90=0.92-1.16 p=0.642 equivalencia=sí
+Sens. ponderado por seguimiento    n=6697 casos= 895 OR=1.06 IC95=0.97-1.15 IC90=0.99-1.13 p=0.183 equivalencia=sí
+Sens. entre hermanos (lineal)      n=5621 diferencia=+0.0241 IC95=+0.0074 a +0.0409
+Secundaria: miedo a extraños       n=3335 casos= 340 OR=0.93 IC95=0.82-1.05 IC90=0.83-1.03 p=0.226 equivalencia=sí
+Secundaria: miedo 4 ítems          n=3335 casos= 340 OR=0.96 IC95=0.84-1.10 IC90=0.86-1.08 p=0.598 equivalencia=sí
