@@ -1,0 +1,16 @@
+*** REAL RESULT ***
+children with >=2 father-status assessments and adult data: 6479; mean share absent 0.093
+H1 father absence -> any self-employment       n= 6479 cases= 852 OR=0.96 95%CI=0.87-1.05 p=0.361
+H2 father absence -> incorporated              n= 6479 cases= 239 OR=0.99 95%CI=0.85-1.15 p=0.880
+Holm (alpha .05): H1 not confirmed; H2 not confirmed
+--- sensitivity ---
+any: without family income covariate           n= 6479 cases= 852 OR=0.95 95%CI=0.86-1.05 p=0.303
+any: >= 3 assessments                          n= 6020 cases= 784 OR=1.00 95%CI=0.90-1.10 p=0.932
+any: mother never self-employed 0-14           n= 4586 cases= 572 OR=0.97 95%CI=0.87-1.08 p=0.609
+any: IPW for adult follow-up                   n= 6479 cases= 852 OR=0.95 95%CI=0.86-1.05 p=0.309
+any: between siblings (linear)                 n= 5392 diff=+0.0136 95%CI=-0.0099 to +0.0371
+incorporated: without family income covariate  n= 6479 cases= 239 OR=0.95 95%CI=0.81-1.10 p=0.479
+incorporated: >= 3 assessments                 n= 6020 cases= 222 OR=1.05 95%CI=0.89-1.23 p=0.546
+incorporated: mother never self-employed 0-14  n= 4586 cases= 157 OR=1.02 95%CI=0.85-1.22 p=0.842
+incorporated: IPW for adult follow-up          n= 6479 cases= 239 OR=0.98 95%CI=0.84-1.14 p=0.788
+incorporated: between siblings (linear)        n= 5392 diff=+0.0037 95%CI=-0.0061 to +0.0135
